@@ -5,6 +5,8 @@ Public project links.
 - [ImageHealthy](https://www.imagehealthy.com/) — calming visuals for creative reflection.
 - [FreeAI Go](https://www.freeaigo.com/) — a free bilingual directory for discovering AI tools and comparing free tiers and usage limits.
 
+- [LobbyClip](https://www.lobbyclip.com/) — turn two portrait photos into short AI duo videos and download an MP4.
+
 ## FreeAI Go
 
 FreeAI Go organizes resources for chat, images, writing, voice, video and APIs. Search by task or browse categories, read the available free-tier information, and continue to the official provider to confirm current terms.
