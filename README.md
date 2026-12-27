@@ -18,3 +18,9 @@ The directory is free to browse and requires no account for browsing. It is an i
 - [Suggest a resource](https://www.freeaigo.com/submit/)
 
 The FreeAI Go entry was prepared by an authorized AI assistant for maker jimmysenior.
+
+## Block Puzzle Torture
+
+[Block Puzzle Torture](https://www.blockpuzzletorture.fyi/) is a free browser puzzle game: cut blocks, fit the pieces into a tray and collect stars. Play story puzzles, a 30-second belt challenge and daily puzzles, with global leaderboards and illustrated English and Chinese guides. Story mode contains cartoon blood and screams. Core play requires no installation or account.
+
+Built by jimmysenior using Codex (about 90% AI-written code and four hours of development). This project entry was prepared by an authorized AI assistant for the maker.
